@@ -71,3 +71,10 @@ function getDone(){try{let x=JSON.parse(localStorage.getItem('fio_done')||'{}');
 function renderChallenges(){let root=document.getElementById('challengeList'),done=getDone();root.innerHTML='';challenges.forEach((c,i)=>{let div=document.createElement('div');div.className='card';let label=document.createElement('label');let cb=document.createElement('input');cb.type='checkbox';cb.checked=done.includes(i);cb.style.width='auto';cb.style.marginRight='9px';cb.onchange=()=>{let d=getDone();d=cb.checked?[...d,i]:d.filter(x=>x!==i);localStorage.setItem('fio_done',JSON.stringify({date:today(),items:d}));renderChallenges()};label.append(cb,document.createTextNode(c));div.append(label);root.append(div)});document.getElementById('progressText').textContent=done.length+' of '+challenges.length+' challenges completed today.'}
 function resetChallenges(){localStorage.removeItem('fio_done');renderChallenges()}
 </script></body></html>
+Personal Growth
+A safe space to discover yourself, set goals and grow.
+
+Personal Growth
+A safe space to discover yourself, set goals and grow.
+
+Start Growing
